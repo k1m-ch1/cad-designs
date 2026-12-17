@@ -1,2 +1,3 @@
 tripod_screw_diameter,6.8mm
-outer_bolt_diameter,16mm
+outer_nut_diameter,16mm
+tripod_nut_to_base_gap,1.6mm
