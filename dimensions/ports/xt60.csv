@@ -1,0 +1,4 @@
+total_height,9mm,this is the total height from top to bottom
+total_width,17mm,this is the total width from left to right
+peak_width,4mm,this is the width of the peak of the xt60 connector
+side_chamfer_length,4.5mm,this is the length of the line that connects the peak to the base
