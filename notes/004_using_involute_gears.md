@@ -125,3 +125,9 @@ Application: low-speed mechanisms, larger printed machinery, heavy-duty prototyp
 | Profile shift coefficient | 0.0 |
 | Helix angle | 0° |
 | Nozzle diameter | 0.4 mm |
+
+# Chaining gears
+
+So sometimes, for a more compact design, perhaps we can chain gears.
+
+So normally, we can chain gears by 
