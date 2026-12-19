@@ -1,2 +1,3 @@
-hole_diameter,22.1mm,this is the diameter if we want to press fit
+hole_diameter_ender_3,22.1mm,this is the diameter if we want to press fit
+hole_diameter_ender_3_v2,22.3mm,this is the diameter if we want to press fit
 thickness,7mm
